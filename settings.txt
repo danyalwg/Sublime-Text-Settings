@@ -1,0 +1,25 @@
+{
+    "font_size": 12,                // Set font size to your preference
+    "ignored_packages": ["Vintage",
+    ], // Disable unused packages
+    "auto_complete": true,           // Enable auto-completion
+    "auto_complete_delay": 50,       // Reduce delay for auto-completion
+    "auto_match_enabled": true,      // Auto-match brackets and quotes
+    "highlight_line": true,          // Highlight the current line
+    "tab_size": 4,                   // Default tab size
+    "translate_tabs_to_spaces": true, // Convert tabs to spaces
+    "word_wrap": "auto",             // Enable word wrap for long lines
+    "hot_exit": false,               // Disable saving the state on exit
+    "remember_open_files": false,    // Do not reopen files from the last session
+    "scroll_past_end": true,         // Allow scrolling past the end of the file
+    "show_full_path": true,          // Show the full path in the title bar
+    "theme": "Adaptive.sublime-theme", // Use adaptive theme
+    "color_scheme": "Packages/Color Scheme - Default/Monokai.sublime-color-scheme", // Use Monokai color scheme
+    "trim_trailing_white_space_on_save": true, // Trim unnecessary white space
+    "ensure_newline_at_eof_on_save": true,    // Add a newline at EOF if missing
+    "bold_folder_labels": true,               // Make folder labels bold in sidebar
+    "gpu_window_buffer": true,                // Enable GPU rendering for better performance
+    "fade_fold_buttons": false,               // Keep fold buttons always visible
+    "caret_extra_width": 1,                   // Adjust caret width for better visibility
+    "drag_text": false,                        // Prevent accidental text dragging
+}
